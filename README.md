@@ -6,7 +6,7 @@
 
 One line in the voice of a laptop dying at 1% battery: it warned you, you ignored it, so it died mid-sentence — dramatically.
 
-> I gave you three hours of warning, two low-battery pop-ups, and one final blink — you chose “remind me later”, so I chose drama: dead, mid-sentence, at 1%.
+> I gave you three hours of warning, two low-battery pop-ups, and one final blink — you chose "remind me later", so I chose drama: dead, mid-sentence, at 1%.
 
 ## Run it
 
